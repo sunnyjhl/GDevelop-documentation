@@ -1,0 +1,15 @@
+nav:
+    - AI (Chat and AI Agent): ai
+    - games.md
+    - games-dashboard
+    - project-manager
+    - scene-editor
+    - events-editor
+    - Preview: preview.md
+    - debugger
+    - profile
+    - ...
+    - More:
+      - command-palette-and-shortcuts.md
+      - Updates: updates.md
+      - themes

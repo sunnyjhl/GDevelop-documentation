@@ -1,0 +1,69 @@
+{
+  "last_automated_updates_commit": "ec5dc8937205cd8e1b9bdedb434a19da1b822613",
+  "last_improved_things": [
+    {
+      "date": "2026-02-16",
+      "summary": "Enhanced 3D model documentation with animation controls, material types, origin/center points, and shadow configuration"
+    },
+    {
+      "date": "2026-02-16",
+      "summary": "Improved core behavior documentation: added Window Center anchor option, draggable collision mask and Z-order details, destroy outside parameters"
+    },
+    {
+      "date": "2026-02-16",
+      "summary": "Enhanced pathfinding documentation with grid offset properties, path smoothing, obstacle cost clarification, and activation behavior"
+    },
+    {
+      "date": "2026-02-16",
+      "summary": "Improved UI and visual object documentation: enhanced light, button, slider, text, panel sprite, and particle emitter pages with detailed properties and usage tips"
+    },
+    {
+      "date": "2026-02-16",
+      "summary": "Enhanced tween behavior documentation with scale center options, color modes, exponential interpolation, and effect properties"
+    },
+    {
+      "date": "2026-02-16",
+      "summary": "Enhanced Spine object documentation with animation control details, point attachments, skins, mixing duration, and coordinate systems"
+    },
+    {
+      "date": "2026-02-16",
+      "summary": "Improved bitmap text and shape painter documentation: added alignment properties, wrapping width, and comprehensive list of all shape types"
+    },
+    {
+      "date": "2026-02-18",
+      "summary": "Improved variables documentation: added array/structure manipulation operations, object variable use-case guidance, and fixed physics2 typos"
+    },
+    {
+      "date": "2026-02-18",
+      "summary": "Improved platformer and top-down movement docs: added ladder climbing, jumpthru drop-through, ledge grab clarifications, and isometric viewpoint options"
+    },
+    {
+      "date": "2026-02-18",
+      "summary": "Improved sprite and video object docs: added blend modes, color/tint, flip operations, animation speed scale, and fixed video typos and playback speed range"
+    },
+    {
+      "date": "2026-02-18",
+      "summary": "Improved audio docs with fade, pitch/rate, seeking, unload, and spatial sound; improved linked objects docs with bidirectional links, auto-cleanup, and use cases"
+    },
+    {
+      "date": "2026-02-20",
+      "summary": "Improved events docs: fixed truncated sentence and added execution-flow diagram in async.md, fixed backtick typo in while/index.md, removed stray word in gamejolt publishing doc"
+    },
+    {
+      "date": "2026-02-23",
+      "summary": "Improved scene editor docs: fixed broken URL in scene-editor/index.md, added enable/disable effect and parameter type info to layer-effects.md, and added lighting layer and follow-base-layer-camera docs to layers-and-cameras.md"
+    },
+    {
+      "date": "2026-02-22",
+      "summary": "Fixed publishing docs: removed outdated 'iOS coming soon' claim, fixed broken mobile links, updated Android sideloading instructions for Android 8+, and clarified macOS/Windows security bypass steps"
+    },
+    {
+      "date": "2026-02-23",
+      "summary": "Improved mouse-touch docs with mouse buttons, wheel scrolling, and cursor coordinate notes; improved storage docs with value types, existence check, deletion, and macOS save path"
+    },
+    {
+      "date": "2026-02-24",
+      "summary": "Fixed custom behavior lifecycle method names (onStepPreEvents/onStepPostEvents → doStepPreEvents/doStepPostEvents) and updated collisions doc to reference Physics 2 instead of deprecated Physics behavior"
+    }
+  ]
+}

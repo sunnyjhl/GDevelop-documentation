@@ -1,0 +1,22 @@
+nav:
+    - index.md
+    - Android: android
+    - iOS: ios
+    - Desktop (Windows, macOS, Linux): windows-macos-linux.md
+    - Web (gd.games): web.md
+    - Stores and more:
+      - Steam: publish-to-steam
+      - Amazon App Store: publishing-to-amazon-app-store.md
+      - Instant Games on Facebook: publishing-to-facebook-instant-games
+      - CrazyGames: crazy-games
+      - Poki: poki
+      - Itch.io: publishing-to-itch-io.md
+      - Game Jolt: publishing-to-gamejolt-store.md
+      - Microsoft Store: publishing-to-windows-store.md
+      - Even more:
+        - ...
+    - Manual exports:
+      - HTML5: html5_game_in_a_local_folder.md
+      - Mobile (with Cordova): android_and_ios_with_cordova.md
+      - Desktop (with Electron): windows-macos-linux-with-electron.md
+    - Marketing your game: marketing

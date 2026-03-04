@@ -1,0 +1,35 @@
+# Read pixels
+
+<img src="https://resources.gdevelop-app.com/assets/Icons/Glyphster Pack/Master/SVG/Computers and Hardware/Computers and Hardware_screen_computer_image.svg" class="extension-icon"></img>
+Read the values of pixels on the screen.
+
+**Authors and contributors** to this experimental extension: [Bouh](https://gd.games/Bouh).
+
+---
+
+Provides expressions allowing to read the RGB value of pixels on screen.
+
+!!! tip
+    Learn [how to install new extensions](/gdevelop5/extensions/search) by following a step-by-step guide.
+
+## Expressions
+
+| Expression | Description |  |
+|-----|-----|-----|
+| `ReadPixels::ReadPixelAlpha(number, number)` | Return the alpha component of the pixel at the specified position. ||
+| | _🔢 Number_ | Position X |
+| | _🔢 Number_ | Position Y |
+| `ReadPixels::ReadPixelBlue(number, number)` | Return the blue component of the pixel at the specified position. ||
+| | _🔢 Number_ | Position X |
+| | _🔢 Number_ | Position Y |
+| `ReadPixels::ReadPixelGreen(number, number)` | Return the green component of the pixel at the specified position. ||
+| | _🔢 Number_ | Position X |
+| | _🔢 Number_ | Position Y |
+| `ReadPixels::ReadPixelRed(number, number)` | Return the red component of the pixel at the specified position. ||
+| | _🔢 Number_ | Position X |
+| | _🔢 Number_ | Position Y |
+
+
+---
+
+*This page is an auto-generated reference page about the **Read pixels** extension for [GDevelop, the open-source, AI-powered, cross-platform game engine designed for everyone](https://gdevelop.io/).* Learn more about [all GDevelop extensions here](/gdevelop5/extensions).
